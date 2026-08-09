@@ -23,16 +23,19 @@ public HelloController(EmployeeService employeeService) {
     }
     @GetMapping("/status")
     public String status() {
+    	
         return "Applicationn is runung and up !!";
     }
     
     @GetMapping("/getAddress")
     public String getAddress() {
+    	
 		return employeeService.getEmployeeAddress();
 	}
     
     @GetMapping("/getLocation")
     public String getLocation() {
+    	
     	return employeeService.getLocation();
     }
 }
