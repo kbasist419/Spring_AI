@@ -10,4 +10,5 @@ public class SpringAiRndApplication {
 		SpringApplication.run(SpringAiRndApplication.class, args);
 	}
 
+	
 }
